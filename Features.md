@@ -1,0 +1,1 @@
+Here we will be finding features of SQL editor.
