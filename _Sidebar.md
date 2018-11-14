@@ -1,2 +1,2 @@
-[Home](home.md)
-[Features](Features.md)
+* [Home](home.md)
+* [Features](Features.md)
