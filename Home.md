@@ -3,10 +3,10 @@
 ### About SQL Editor ### 
 A graphical user interface for SQL Editor.
 
-<img style="float: left;" src="https://github.com/struts2spring/sql-editor/tree/master/src/images/Opal_database.png">     
+<img style="float: left;" src="https://github.com/struts2spring/sql-editor/blob/master/src/images/Opal_database.png">     
 
 ## What is SQL editor?
-=======================
+
 SQL editor is free, open source,  Integrated Development Environment(IDE) for working with SQL in SQLite databases. 
 
 
