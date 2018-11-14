@@ -10,7 +10,7 @@ A graphical user interface for SQL Editor.
 SQL editor is free, open source,  Integrated Development Environment(IDE) for working with SQL in SQLite databases. 
 
 
-![Screen 1](https://github.com/struts2spring/sql-editor/blob/master/docs/images/screen_1.PNG)
+![Screen 1](./images/dashboard.PNG)
 
 # Description: 
 
